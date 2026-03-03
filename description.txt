@@ -1,0 +1,39 @@
+Want to master JavaScript from beginner to advanced level?
+This complete JavaScript Mastery Roadmap will guide you step-by-step from core fundamentals to real-world projects, backend basics, and interview preparation.
+
+💻 Source Code: 
+
+This course covers:
+✅ JavaScript Fundamentals
+✅ ES6+ Modern Features
+✅ DOM Manipulation
+✅ Async/Await & Promises
+✅ Fetch API & REST APIs
+✅ Node.js Basics
+✅ Express.js Introduction
+✅ Real-World Projects
+✅ Interview Preparation
+
+This is not just about learning syntax — it’s about thinking like a JavaScript engineer and building production-ready skills.
+
+If you follow this course seriously, you’ll be able to:
+✅ Build real web applications
+✅ Work with APIs confidently
+✅ Understand asynchronous JavaScript deeply
+✅ Move toward React, Backend, or Full-Stack Development
+✅ Start freelancing with real skills
+
+👨‍💻 Created By
+=====================
+Naimul Islam Mehedi
+Full-Stack Engineer
+
+🔗 Connect With Me
+=====================
+📘 Facebook: naimulsilammehedi1
+▶️ YouTube: naimulsilammehedi
+💼 LinkedIn: naimulsilammehedi
+💻 GitHub: naimulsilammehedi
+
+🏷️ Tags
+javascript full course, javascript roadmap, learn javascript, javascript tutorial for beginners, modern javascript, es6 tutorial, async await javascript, promises in javascript, javascript projects, node js tutorial, express js beginner, frontend developer roadmap, web development course, javascript interview questions, programming tutorial, javascript bangla tutorial, coding for beginners, full stack developer roadmap
